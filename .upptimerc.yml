@@ -1,0 +1,91 @@
+owner: ardo-sirivs
+repo: ids-upp
+runner: ["self-hosted"]
+
+sites:
+   # GET METHOD
+  - name: BMS
+    url: https://bms.idsystems.co.id
+    method: GET
+  - name: zabbix
+    url: http://172.172.255.184/zabbix
+    method: GET  
+
+    #TCP Ping Section
+  - name: proxmox-server
+    url: 172.172.255.254
+    port: 8006
+    check: "tcp-ping"
+  - name: Mikrotik-HGR3 (HSP)
+    url: 103.151.219.230
+    port: 8181
+    check: "tcp-ping"
+  - name: Mikrotik-WHIV (HSP)
+    url: 103.115.28.53
+    port: 32764
+    check: "tcp-ping"
+  - name: Mikrotik-WH172 (HSP)
+    url: 210.79.165.100
+    port: 8181
+    check: "tcp-ping"
+  - name: Mikrotik-WH172 (MORATEL)
+    url: 45.121.216.4
+    port: 8181
+    check: "tcp-ping"
+  - name: Mikrotik-Ravindo (HSP)
+    url: 103.121.215.26
+    port: 8181
+    check: "tcp-ping"
+  - name: Server-Absen
+    url: 172.172.255.192
+    port: 4370
+    check: "tcp-ping"
+  - name: BITWARDEN
+    url: 172.172.255.232
+    port: 80
+    check: "tcp-ping"
+  - name: Papercut-HGR3
+    url: 192.168.32.4
+    port: 9191
+    check: "tcp-ping"
+  - name: Papercut-WHIV
+    url: 192.168.42.4
+    port: 9191
+    check: "tcp-ping"
+  - name: Papercut-RV
+    url: 192.168.22.4
+    port: 9191
+    check: "tcp-ping"
+  - name: Papercut-HQ
+    url: 192.168.2.3
+    port: 9191
+    check: "tcp-ping"
+  - name: NAS
+    url: 192.168.50.2
+    port: 5000
+    check: "tcp-ping"
+    
+status-website:
+
+  baseUrl: /
+  logoUrl: https://raw.githubusercontent.com/ardo-sirivs/ids-upp/master/assets/IDS LOGO.jpg
+  name: IDS System Monitoring
+  introTitle: IDS Monitoring for Systems
+  introMessage: A platform to monitor in one go
+  navbar:
+    - title: IDS Official Website
+      href: https://www.indonesiadefenceservices.com
+    - title: Support Desk
+      href: it-support@indonesiadefenceservices.com
+  theme: dark
+  customCSS: |
+    :root {
+      --primary-color: #004a99; /* Example: Your company's brand blue */
+      --success-color: #28a745;
+    }
+    footer { display: none !important; }
+
+i18n:
+  footer: " "
+  poweredBy: " "
+
