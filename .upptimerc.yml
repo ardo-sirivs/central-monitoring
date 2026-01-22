@@ -1,5 +1,5 @@
 owner: ardo-sirivs
-repo: ids-upp
+repo: central-monitoring
 runner: ["self-hosted"]
 
 sites:
@@ -67,7 +67,7 @@ sites:
     
 status-website:
 
-  baseUrl: /
+  baseUrl: /central-monitoring
   logoUrl: https://raw.githubusercontent.com/ardo-sirivs/ids-upp/master/assets/IDS LOGO.jpg
   name: IDS System Monitoring
   introTitle: IDS Monitoring for Systems
